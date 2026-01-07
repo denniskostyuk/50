@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">NMedia</string>
+    <string name="nmedia">NMedia!</string>
+    <string name="description_post_avatar">Post author avatar</string>
+    <string name="description_post_like" translatable="false">Post description</string>
+    <string name="repost" translatable="false">5</string>
+    <string name="looked" translatable="false">5</string>
+    <string name="likes_description" translatable="false">Likes</string>
+    <string name="menu_remove">Remove</string>
+    <string name="post_text">Post text</string>
+    <string name="error_empty_content"> Error: empty content </string>
+    <string name="menu_edit">Edit</string>
+    <string name="description_post_menu" translatable="false">Post menu</string>
+    <string name="chooser_share_post">Share post</string>
+</resources>

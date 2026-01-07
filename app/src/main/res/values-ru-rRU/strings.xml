@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">НМедиа</string>
+    <string name="nmedia">НМедиа!</string>
+    <string name="description_post_avatar">Аватар автора</string>
+    <string name="menu_remove">Удалить</string>
+    <string name="post_text">Добавить пост</string>
+    <string name="error_empty_content">Ошибка: Пост не может быть пустым</string>
+    <string name="menu_edit">Изменить</string>
+    <string name="chooser_share_post">Поделиться</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    //--------------------------------------- CheckBox (не используется, сохранено для истории)
+
+    <style name="Widget.AppTheme.LikeCheckBox" parent="Widget.Material3.CompoundButton.CheckBox">
+        <item name="buttonTint">@color/heart_color</item>
+    </style>
+
+    <style name="Widget.AppTheme.EyeCheckBox" parent="Widget.Material3.CompoundButton.CheckBox">
+        <item name="buttonTint">@color/eye_color</item>
+    </style>
+
+    <style name="Widget.AppTheme.MoreCheckBox" parent="Widget.Material3.CompoundButton.CheckBox">
+        <item name="buttonTint">@color/more_color</item>
+    </style>
+
+    <style name="Widget.AppTheme.ShareCheckBox" parent="Widget.Material3.CompoundButton.CheckBox">
+        <item name="buttonTint">@color/share_color</item>
+    </style>
+
+    //--------------------------------------- Button
+
+    <style name="Widget.AppTheme.LikeButton" parent="Widget.Material3.Button.TextButton.Icon">
+        <item name="iconTint">@color/heart_color</item>
+        <item name="android:textColor">@color/text_color</item>
+    </style>
+
+    <style name="Widget.AppTheme.EyeButton" parent="Widget.Material3.Button.TextButton.Icon">
+        <item name="iconTint">@color/eye_color</item>
+        <item name="android:textColor">@color/text_color</item>
+    </style>
+
+    <style name="Widget.AppTheme.MoreButton" parent="Widget.Material3.Button.TextButton.Icon">
+        <item name="iconTint">@color/more_color</item>
+    </style>
+
+    <style name="Widget.AppTheme.ShareButton" parent="Widget.Material3.Button.TextButton.Icon">
+        <item name="iconTint">@color/share_color</item>
+        <item name="android:textColor">@color/text_color</item>
+    </style>
+
+</resources>
